@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-btnClr: #1A2235;
+  --color-lineClr: #94A3B8;
+  --color-bgClr: #0A0F1C;
+}
